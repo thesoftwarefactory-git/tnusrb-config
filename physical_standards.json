@@ -1,0 +1,39 @@
+{
+  "last_updated": "2026-07-06",
+  "pmt": {
+    "male": { "height_cm": 170, "chest_unexpanded_cm": 81, "chest_expanded_cm": 86 },
+    "male_sc_st": { "height_cm": 166, "chest_unexpanded_cm": 78, "chest_expanded_cm": 83 },
+    "female": { "height_cm": 159 },
+    "ex_servicemen": { "height_cm": 170, "chest_unexpanded_cm": 81, "chest_expanded_cm": 86 }
+  },
+  "pet": {
+    "male": { "event": "1500m run", "target": "≤ 7 min" },
+    "female": { "event": "400m run", "target": "≤ 2 min 30 sec" },
+    "ex_servicemen": { "event": "1500m run", "target": "≤ 8 min" }
+  },
+  "peft": {
+    "male": {
+      "events": ["rope_climb", "long_jump", "100m_run"],
+      "standards": {
+        "rope_climb": { "8_marks": null, "4_marks": null },
+        "long_jump": { "8_marks": null, "4_marks": null },
+        "100m_run": { "8_marks": null, "4_marks": null }
+      }
+    },
+    "female": {
+      "events": ["long_jump", "shot_put", "100m_run"],
+      "standards": {
+        "long_jump": { "8_marks": null, "4_marks": null },
+        "shot_put": { "8_marks": null, "4_marks": null },
+        "100m_run": { "8_marks": null, "4_marks": null }
+      }
+    },
+    "ex_servicemen": {
+      "events": ["shot_put", "long_jump"],
+      "standards": {
+        "shot_put": { "8_marks": null, "4_marks": null },
+        "long_jump": { "8_marks": null, "4_marks": null }
+      }
+    }
+  }
+}
